@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(90, 19, 8);
+}
+.text-white{
+    color: blue;
+}
+.text-white{
+    text-align:center; 
+background-color:orange;
+}
+p{
+    background-color:red;
+    height: 50px;
+    text-align: center;
+}
+#Header{
+    background-color: blanchedalmond;
+    height: 30px;
+    text-align: center;
+
+}
+#kkk{
+    background-color: chartreuse;
+    height: 70px;
+    text-align: center;
+}
